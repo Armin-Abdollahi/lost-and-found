@@ -1,0 +1,11 @@
+body{
+    margin:0;
+    font-family: Vazirmatn, sans-serif;
+    background: var(--color-background);
+    color: var(--color-dark);
+  }
+  
+  *{
+    box-sizing: border-box;
+  }
+  
