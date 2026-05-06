@@ -188,7 +188,7 @@ POST /server/add_item.php
 
 ---
 
-## Author
+## 🧑🏻‍💻 Authors
 
 - Armin Abdollahi
 - Sarina Kasaiyan
