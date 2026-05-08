@@ -174,15 +174,6 @@ Add item
 ```
 POST /server/add_item.php
 ```
-
----
-
-![alt text](Screenshot_26-4-2026_122416_localhost.jpeg)
-
-![alt text](Screenshot_26-4-2026_122510_localhost.jpeg)
-
-![alt text](Screenshot_26-4-2026_122520_localhost.jpeg)
-
 ---
 
 ## Future Improvements
