@@ -5,13 +5,13 @@ Users can register lost or found items, search through reports, and contact the 
 
 This project is built with **React + Vite for the frontend** and **PHP + MySQL for the backend**.
 
-<img src="https://github.com/user-attachments/assets/fc56834f-30dc-4fcc-94bb-d9b98c737c8b" width="600"/>
+<img src="https://github.com/user-attachments/assets/fc56834f-30dc-4fcc-94bb-d9b98c737c8b" width="700"/>
 
-<img src="https://github.com/user-attachments/assets/032a216b-b2d5-454e-a405-f8c52c2ac651" width="600"/>
+<img src="https://github.com/user-attachments/assets/032a216b-b2d5-454e-a405-f8c52c2ac651" width="700"/>
 
-<img src="https://github.com/user-attachments/assets/45a148a8-0066-4ddc-8e42-4f62dfcae01e" width="600"/>
+<img src="https://github.com/user-attachments/assets/45a148a8-0066-4ddc-8e42-4f62dfcae01e" width="700"/>
 
-<img src="https://github.com/user-attachments/assets/9a06dcc1-65ac-4dc8-85d8-f8d5c9107ac8" width="600"/>
+<img src="https://github.com/user-attachments/assets/9a06dcc1-65ac-4dc8-85d8-f8d5c9107ac8" width="700"/>
 
 ---
 
